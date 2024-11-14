@@ -98,6 +98,11 @@ The Wizard will guide you through the new Wodel-Test Designer project creation p
 
 ![Meta-model selection](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-meta-model.png)
 
+Next press finish.
+
+![Meta-model load](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-meta-model-load.png)
+
+
 
 
 
