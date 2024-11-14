@@ -140,6 +140,14 @@ To generate an Eclipse update-site installer for the current MuT Tool configurat
 
 ![Update-site generation by means of the Wodel-Test Designer framework](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-wodel-test.png)
 
-Next when the process to generate the feature and update-site plugin projects is finished, we are ready to compile the new MuT tool and generate the update-site package ready to be installed.
+Next, when the process to generate the feature and update-site plugin projects is finished, we are ready to compile the new MuT tool and generate the update-site package ready to be installed.
 
 ![Update-site plugin project](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-generated-update-site.png)
+
+Then we synchronize the feature plugin project included within the update-site.
+
+![Feature synchronizing](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-synchronize-update-site.png)
+
+Lastly, we compile the included feature plugins to generate the update-site installer. This is a collection of Eclipse compatible .jar libraries ready to be installed in a different Eclipse IDE.
+
+![Update-site build](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-synchronize-build-all.png)
