@@ -52,4 +52,11 @@ Finally, if you get this pop-up message after following these steps, then you ha
 
 ![Wodel-Test Designer installation succeeded](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/software-update.png)
 
+Alternatively, you can download this [Eclipse + Wodel-Test Designer](https://www.dropbox.com/s/tmtsjanssno06sq/eclipse.zip?dl=0) already installed (Windows version only).
+
+You also need to have installed the [Java 11 JDK](https://www.oracle.com/es/java/technologies/javase/jdk11-archive-downloads.html) in your local machine. If your purpose using Wodel-Test Designer is only test the provided examples and not to create new MuT Tools using the framework, you can omit this).
+
+![Java 11 JDK](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/java-11.png)
+
+
 
