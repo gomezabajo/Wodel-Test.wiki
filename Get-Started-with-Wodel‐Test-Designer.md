@@ -38,3 +38,13 @@ Then, press finish.
 
 ![Wodel-Test Designer installation](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-install-2.png)
 
+Next, you need to trust the authorities providing the software for Wodel-Test Designer ([Pablo Gómez](https://github.com/gomezabajo) from [Universidad Autónoma de Madrid](https://www.uam.es/uam/inicio)) ...
+
+![Wodel-Test Designer trust authorities](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-install-3.png)
+
+... and the [anATLyzer extension](https://anatlyzer.github.io/) ([Jesús Sánchez](https://github.com/jesusc), from [University of Murcia](https://www.um.es/)).
+
+![anATLyzer extension trust authorities](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-install-4.png)
+
+Please note that Wodel-Test Designer only uses the anATLyzer extension in case the target of the current MuT tool creator is to extend the [Wodel-Test for ATL MuT Tool example](https://gomezabajo.github.io/Wodel-Test/dropdown/Wodel-Test%20plugins_Wodel-Test%20for%20ATL/) provided.
+
