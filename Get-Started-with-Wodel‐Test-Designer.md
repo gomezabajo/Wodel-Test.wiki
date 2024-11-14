@@ -74,6 +74,10 @@ Next, we add the Java 11 JDK installation path as the Eclipse JRE in use for the
 
 ![Eclipse JRE 11 definition](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/jre-11-definition.png)
 
+Next, we select this JRE 11 we have added in the previous steps as the current JRE for the workspace in use.
+
+![Eclipse JRE 11 definition](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/select-jre-11.png)
+
 
 
 
