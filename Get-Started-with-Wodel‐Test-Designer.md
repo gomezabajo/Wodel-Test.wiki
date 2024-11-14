@@ -139,3 +139,7 @@ When we have already configured the specifications of the new MuT Tool, we can p
 To generate an Eclipse update-site installer for the current MuT Tool configuration, we need to right-click on the .mutator file, next click on the context menu 'Wodel-Test...' and lastly, click on 'Generate Wodel-Test update-site'.
 
 ![Update-site generation by means of the Wodel-Test Designer framework](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-wodel-test.png)
+
+Next when the process to generate the feature and update-site plugin projects is finished, we are ready to compile the new MuT tool and generate the update-site package ready to be installed.
+
+![Update-site plugin project](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-generated-update-site.png)
