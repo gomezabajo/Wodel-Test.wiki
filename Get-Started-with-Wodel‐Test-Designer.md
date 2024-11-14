@@ -34,3 +34,7 @@ Select and install Wodel-Test Designer (Wodel + Wodel-Test).
 
 ![Wodel-Test Designer installation](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-install.png)
 
+Then, press finish.
+
+![Wodel-Test Designer installation](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-install-2.png)
+
