@@ -64,5 +64,17 @@ Please, select the menu entry Window → Preferences → Java → Compiler and s
 
 ![Compiler compliance level](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/compiler-compliance-level-11.png)
 
+Next, we add the Java 11 JDK installation path as the Eclipse JRE in use for the current workspace.
+
+![Eclipse installed JREs](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/installed-jres-add-new.png)
+
+![Eclipse installed JREs](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/add-new-jre.png)
+
+![Eclipse add new JRE](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/new-jre-type.png)
+
+![Eclipse JRE 11 definition](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/jre-11-definition.png)
+
+
+
 
 
