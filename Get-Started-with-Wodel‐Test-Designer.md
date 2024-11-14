@@ -106,7 +106,11 @@ Next press finish.
 
 ### Configure the corresponding domain specifications within the new Wodel-Test Designer project
 
-A Wodel-Test Designer project allows to the MuT Tool creator to include the domain meta-model and the T2M and M2T transformations in case the domain artifacts are textual. The Wodel-Test Designer project allows to define the interesting mutation operators and their intended execution schedule through the Wodel DSL, and the corresponding mechanisms to execute the domain artifacts and to execute the test suites. The Wodel-Test Designer IDE includes code completion and code validation within the corresponding editors of the Wodel DSL and the Java language.
+A Wodel-Test Designer project allows to the MuT Tool creator to include the domain meta-model and the T2M and M2T transformations in case the domain artifacts are textual. 
+
+The Wodel-Test Designer project allows to define the interesting mutation operators and their intended execution schedule through the Wodel DSL, and the corresponding mechanisms to execute the domain artifacts and to execute the test suites. 
+
+In addition, the Wodel-Test Designer IDE includes code completion and code validation within the provided editors of the Wodel DSL and the Java language.
 
 
 
