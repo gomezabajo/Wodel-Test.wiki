@@ -142,4 +142,4 @@ To generate an Eclipse update-site installer for the current MuT Tool configurat
 
 Next when the process to generate the feature and update-site plugin projects is finished, we are ready to compile the new MuT tool and generate the update-site package ready to be installed.
 
-![Update-site plugin project](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-generated-update-site.png)
+![Update-site plugin project](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-generated-update-site.png)
