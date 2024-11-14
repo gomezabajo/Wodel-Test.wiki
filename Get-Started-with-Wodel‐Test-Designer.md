@@ -58,5 +58,11 @@ You also need to have installed the [Java 11 JDK](https://www.oracle.com/es/java
 
 ![Java 11 JDK](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/java-11.png)
 
+Next there are a few tips on how to configure your Eclipse environment to use Java 11 (remember that this is only required in case you need to create new MuT Tools using Wodel-Test Designer).
+
+Please, select the menu entry Window → Preferences → Java → Compiler and set the 'Compiler compliance level' value to 11. 
+
+![Compiler compliance level](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/compiler-compliance-level-11.png)
+
 
 
