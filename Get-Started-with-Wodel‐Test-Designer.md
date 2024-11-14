@@ -90,10 +90,13 @@ The first step is to create a new Wodel project with the Wodel-Test extension by
 
 ![Create a Wodel project](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-new-project.png)
 
-Now we select the Wodel-Test extension from the drop-down list provided.
+Now we select the Wodel-Test extension from the drop-down list provided and continue via Next.
 
-![Create a Wodel project](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-new-project-2.png)
+![Select Wodel-Test extension](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-new-project-2.png)
 
+The Wizard will guide you through the new Wodel-Test Designer project creation process. You must introduce the domain meta-model to let the Wodel-Test Designer engine load it.
+
+![Meta-model selection](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-meta-model.png)
 
 
 
