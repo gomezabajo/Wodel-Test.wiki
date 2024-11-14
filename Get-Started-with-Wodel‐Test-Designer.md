@@ -38,7 +38,7 @@ Then, press finish.
 
 ![Wodel-Test Designer installation](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-install-2.png)
 
-Next, you need to trust the authorities providing the software for Wodel-Test Designer ([Pablo Gómez](https://github.com/gomezabajo) from [Universidad Autónoma de Madrid](https://www.uam.es/uam/inicio)) and [AnATLyzer](https://anatlyzer.github.io/) ([Jesús Sánchez](https://github.com/jesusc), from [University of Murcia](https://www.um.es/)).
+Next, you need to trust the authorities.
 
 ![Wodel-Test Designer trust authorities](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-install-3.png)
 
