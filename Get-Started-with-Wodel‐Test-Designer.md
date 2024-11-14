@@ -112,6 +112,10 @@ The Wodel-Test Designer project allows to define the interesting mutation operat
 
 In addition, the Wodel-Test Designer IDE includes code completion and code validation within the provided editors of the Wodel DSL and the Java language.
 
+The model-based Wodel DSL editor for model mutation eases the definition of mutation operators using a smooth and unified syntax for any domain.
+
+![Wodel DSL editor](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-editor.png)
+
 
 
 
