@@ -54,11 +54,13 @@ Finally, if you get this pop-up message after following these steps, then you ha
 
 Alternatively, you can download this [Eclipse + Wodel-Test Designer](https://www.dropbox.com/s/tmtsjanssno06sq/eclipse.zip?dl=0) already installed (Windows version only).
 
+### Java 11 configuration within Eclipse (only when your purpose is to create new MuT tools using Wodel-Test Designer)
+
 You also need to have installed the [Java 11 JDK](https://www.oracle.com/es/java/technologies/javase/jdk11-archive-downloads.html) in your local machine. If your purpose using Wodel-Test Designer is only test the provided examples and not to create new MuT Tools using the framework, you can omit this.
 
 ![Java 11 JDK](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/java-11.png)
 
-Next there are a few tips on how to configure your Eclipse environment to use Java 11 (remember that this is only required in case you need to create new MuT Tools using Wodel-Test Designer).
+Next there are a few tips on how to configure your Eclipse environment to use Java 11. remember that this is only required in case you need to create new MuT Tools using Wodel-Test Designer.
 
 Please, select the menu entry Window → Preferences → Java → Compiler and set the 'Compiler compliance level' value to 11. 
 
@@ -74,11 +76,13 @@ Next, we add the Java 11 JDK installation path as the Eclipse JRE in use for the
 
 ![Eclipse JRE 11 definition](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/jre-11-definition.png)
 
-Next, we select this JRE 11 we have added in the previous steps as the current JRE for the workspace in use.
+Next, we select this JRE 11 we have added in the previous steps as the current JRE for the workspace in use and we click 'Apply and Close' at the bottom.
 
-![Eclipse JRE 11 definition](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/select-jre-11.png)
+![Eclipse JRE 11 selection](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/select-jre-11.png)
 
+Now we reopen the preferences view and we select this JRE 11 as the default JRE used within this workspace and we click 'Apply and Close' at the bottom of this window too.
 
+![Eclipse JRE 11 by default](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/jre-11-by-default.png)
 
 
 
