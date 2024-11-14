@@ -106,7 +106,7 @@ Next press finish.
 
 Lastly, accept to add the Xtext nature to the project.
 
-![Xtext nature](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-xtext.png)
+![Xtext nature](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-xtext-nature.png)
 
 ### Configure the corresponding domain specifications within the new Wodel-Test Designer project
 
