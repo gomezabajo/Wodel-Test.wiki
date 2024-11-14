@@ -1,6 +1,6 @@
 ## Wodel-Test Designer Tutorial
 
-The goal of this tutorial is to present Wodel-Test Designer through a simple example. You can download a zipped version of the project [here](https://gomezabajo.github.io/Wodel-Test/zip/designer.zip), or create a new one within in your Eclipse workspace using the File->New->Other->Wodel->New Wodel Project and select the Wodel-Test extension from the dropdown list.
+The goal of this tutorial is to present Wodel-Test Designer through a simple example. You can download a zipped version of the project [here](https://gomezabajo.github.io/Wodel-Test/zip/designer.zip), or create a new one within in your Eclipse workspace using the File → New → Other → Wodel → New Wodel Project and select the Wodel-Test extension from the drop-down list.
 
 ## Introduction
 
