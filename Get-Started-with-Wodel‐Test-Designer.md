@@ -104,6 +104,10 @@ Next press finish.
 
 ![Meta-model load](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-meta-model-load.png)
 
+Lastly, accept the Xtext nature.
+
+![Xtext nature](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-xtext.png)
+
 ### Configure the corresponding domain specifications within the new Wodel-Test Designer project
 
 A Wodel-Test Designer project allows to the MuT Tool creator to include the domain meta-model and the T2M and M2T transformations in case the domain artifacts are textual. 
@@ -128,7 +132,7 @@ In this example of a [MuT Tool for Logic or Digital Circuits](https://gomezabajo
 
 ![Wodel-Test for Logic Circuits](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-java-3.png)
 
-### Synthesis of the new MuT Tool 
+### Synthesis of the new MuT Tool installer
 
 When we have already configured the specifications of the new MuT Tool, we can proceed to generate its installer. The Wodel-Test Designer framework provides some automatic mechanisms to ease this process.
 
