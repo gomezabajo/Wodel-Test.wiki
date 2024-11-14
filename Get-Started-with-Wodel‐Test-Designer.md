@@ -124,7 +124,7 @@ The Wodel-Test Designer framework provides an extension point (class WodelTest.j
 
 ![Wodel-Test Java class](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-java.png)
 
-In this example of a [MuT Tool for Logic or Digital Circuits](https://gomezabajo.github.io/Wodel-Test/dropdown/Wodel-Test%20plugins_Wodel-Test%20for%20Logic%20Circuits/), we can benefit from this extension and include a library written in the Java language to handle these Logic Circuit artifacts.
+In this example of a [MuT Tool for Logic or Digital Circuits](https://gomezabajo.github.io/Wodel-Test/dropdown/Wodel-Test%20plugins_Wodel-Test%20for%20Logic%20Circuits/), we can benefit from this extension and include a Java class to handle these Logic Circuit artifacts.
 
 ![Wodel-Test for Logic Circuits](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-java-3.png)
 
