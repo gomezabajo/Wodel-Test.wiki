@@ -42,7 +42,7 @@ Next, you need to trust the authorities providing the software for Wodel-Test De
 
 ![Wodel-Test Designer trust authorities](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-install-3.png)
 
-... and [AnATLyzer] (https://anatlyzer.github.io/) ([Jesús Sánchez](https://github.com/jesusc), from [University of Murcia](https://www.um.es/)).
+... and [AnATLyzer](https://anatlyzer.github.io/) ([Jesús Sánchez](https://github.com/jesusc), from [University of Murcia](https://www.um.es/)).
 
 ![anATLyzer extension trust authorities](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-install-4.png)
 
