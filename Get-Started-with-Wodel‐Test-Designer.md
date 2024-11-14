@@ -116,6 +116,10 @@ The model-based Wodel DSL editor for model mutation eases the definition of muta
 
 ![Wodel DSL editor](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-editor.png)
 
+The Wodel-Test Designer framework provides an extension point (class WodelTest.java) to include there the specific ingredients to generate the corresponding MuT tool, like T2M and M2T transformations, how to execute the corresponding generated mutants against the test suites, and so on.
+
+![Wodel-Test Java class](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-java.png)
+
 
 
 
