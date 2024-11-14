@@ -132,7 +132,7 @@ In this example of a [MuT Tool for Logic or Digital Circuits](https://gomezabajo
 
 ![Wodel-Test for Logic Circuits](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-java-3.png)
 
-### Synthesis of the new MuT Tool installer
+### Synthesis of the new MuT Tool update-site installer
 
 When we have already configured the specifications of the new MuT Tool, we can proceed to generate its installer. The Wodel-Test Designer framework provides some automatic mechanisms to ease this process.
 
