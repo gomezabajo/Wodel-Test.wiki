@@ -32,5 +32,5 @@ Install Wodel-Test Designer by choosing Help → Install New Software... within 
 
 Select and install Wodel-Test Designer (Wodel + Wodel-Test).
 
-![Wodel-Test Designer installation](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-install.png)
+![Wodel-Test Designer installation](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-install.png)
 
