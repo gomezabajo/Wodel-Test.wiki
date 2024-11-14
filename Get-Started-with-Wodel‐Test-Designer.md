@@ -128,6 +128,15 @@ In this example of a [MuT Tool for Logic or Digital Circuits](https://gomezabajo
 
 ![Wodel-Test for Logic Circuits](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-java-3.png)
 
+### Synthesis of the new MuT Tool 
+
+When we have already configured the specifications of the new MuT Tool, we can proceed to generate its installer. The Wodel-Test Designer framework provides some automatic mechanisms to ease this process.
+
+To generate an Eclipse update-site installer for the current MuT Tool configuration, we need to right-click on the .mutator file, next click on the context menu 'Wodel-Test...' and lastly, click on 'Generate Wodel-Test update-site'.
+
+![Update-site generation by means of the Wodel-Test Designer framework](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-wodel-test.png)
+
+
 
 
 
