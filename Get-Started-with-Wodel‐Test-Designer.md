@@ -104,7 +104,7 @@ Next press finish.
 
 ![Meta-model load](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-meta-model-load.png)
 
-Lastly, accept the Xtext nature.
+Lastly, accept to add the Xtext nature to the project.
 
 ![Xtext nature](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-xtext.png)
 
