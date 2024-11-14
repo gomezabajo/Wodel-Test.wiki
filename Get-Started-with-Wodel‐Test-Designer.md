@@ -80,7 +80,7 @@ Next, we select this JRE 11 we have added in the previous steps as the current J
 
 ![Eclipse JRE 11 selection](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/select-jre-11.png)
 
-Now we reopen the preferences view and we select this JRE 11 as the default JRE used within this workspace and we click 'Apply and Close' at the bottom of this window too.
+Next, we reopen the preferences view and we select this JRE 11 as the default JRE used within this workspace. Lastly, we click 'Apply and Close' at the bottom of this window too and we have Java 11 already properly configured within the current Eclipse workspace.
 
 ![Eclipse JRE 11 by default](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/jre-11-by-default.png)
 
