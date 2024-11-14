@@ -116,7 +116,7 @@ The model-based [Wodel DSL editor](https://gomezabajo.github.io/Wodel/) for mode
 
 ![Wodel DSL editor](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-editor.png)
 
-We can easily test if our mutation operators are working as expected by means of thi integrated Wodel tool for model mutation. We can create a sample artifact of our domain and test the mutation operators against it. To generate the mutants from this Wodel-Test Designer IDE, we need to right-click on the .mutator file, next click on the context menu 'Wodel...' and lastly, click on 'Generate mutants'.
+We can easily test if our mutation operators are working as expected by means of thi integrated Wodel tool for model mutation. We can create a sample artifact of our domain and test the mutation operators against it. To generate the mutants from this Wodel-Test Designer IDE, we need to right-click on the .mutator file, next click on the context menu 'Wodel...' and lastly, click on 'Execute mutations'.
 
 ![Mutant generation by means of the Wodel Tool](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-wodel.png)
 
