@@ -54,6 +54,7 @@ Finally, if you get this pop-up message after following these steps, then you ha
 
 Alternatively, you can download this [Eclipse + Wodel-Test Designer](https://www.dropbox.com/s/tmtsjanssno06sq/eclipse.zip?dl=0) already installed (Windows version only).
 
+<!---
 ### Java 11 configuration within Eclipse (only when your purpose is to create new MuT tools using Wodel-Test Designer)
 
 You also need to have installed the [Java 11 JDK](https://www.oracle.com/es/java/technologies/javase/jdk11-archive-downloads.html) in your local machine. If your purpose using Wodel-Test Designer is only test the provided examples and not to create new MuT Tools using the framework, you can omit this.
@@ -83,6 +84,8 @@ Next, we select this JRE 11 we have added in the previous steps as the current J
 Next, we reopen the preferences view and we select this JRE 11 as the default JRE used within this workspace. Lastly, we click 'Apply and Close' at the bottom of this window too and we have Java 11 already properly configured within the current Eclipse workspace.
 
 ![Eclipse JRE 11 by default](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/jre-11-by-default.png)
+
+-->
 
 ## Creating a new MuT Tool using Wodel-Test Designer
 
