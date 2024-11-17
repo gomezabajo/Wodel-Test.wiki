@@ -28,29 +28,29 @@ Install Wodel-Test Designer by choosing Help → Install New Software... within 
 
 [https://gomezabajo.github.io/Wodel/Wodel-Test/update-site/designer](https://gomezabajo.github.io/Wodel/Wodel-Test/update-site/designer)
 
-![Wodel-Test Designer update-site](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-update-site.png)
+![Wodel-Test Designer update-site](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-update-site.png)
 
 Select and install Wodel-Test Designer (Wodel + Wodel-Test).
 
-![Wodel-Test Designer installation](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-install.png)
+![Wodel-Test Designer installation](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-install.png)
 
 Then, press finish.
 
-![Wodel-Test Designer installation](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-install-2.png)
+![Wodel-Test Designer installation](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-install-2.png)
 
 Next, you need to trust the authorities.
 
-![Wodel-Test Designer trust authorities](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-install-3.png)
+![Wodel-Test Designer trust authorities](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-install-3.png)
 
 Please note that Wodel-Test Designer only uses AnATLyzer in case the target of the current MuT tool creator is to extend the [Wodel-Test for ATL MuT Tool](https://gomezabajo.github.io/Wodel-Test/dropdown/Wodel-Test%20plugins_Wodel-Test%20for%20ATL/) example provided.
 
 Next, please trust the unsigned content and proceed:
 
-![Wodel-Test Designer trust unsigned content](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-install-4.png)
+![Wodel-Test Designer trust unsigned content](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/install-4.png)
 
 Finally, if you get this pop-up message after following these steps, then you have succeeded with the Wodel-Test Designer installation. Click restart to complete the installation.
 
-![Wodel-Test Designer installation succeeded](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/software-update.png)
+![Wodel-Test Designer installation succeeded](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/finish-update.png)
 
 Alternatively, you can download this [Eclipse + Wodel-Test Designer](https://www.dropbox.com/s/tmtsjanssno06sq/eclipse.zip?dl=0) already installed (Windows version only).
 
