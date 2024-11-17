@@ -46,7 +46,7 @@ Please note that Wodel-Test Designer only uses AnATLyzer in case the target of t
 
 Next, please trust the unsigned content and proceed:
 
-![Wodel-Test Designer trust unsigned content](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/install-4.png)
+![Wodel-Test Designer trust unsigned content](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-install-4.png)
 
 Finally, if you get this pop-up message after following these steps, then you have succeeded with the Wodel-Test Designer installation. Click restart to complete the installation.
 
