@@ -151,7 +151,7 @@ Then we synchronize the feature plugin project included within the update-site.
 
 ![Feature synchronizing](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-synchronize-update-site.png)
 
-Lastly, we compile the included feature plugins to generate the update-site installer. This is a collection of Eclipse compatible .jar libraries including the specified configurations for the MuT Tool ready to be installed in a different Eclipse IDE and used by the testers.
+Lastly, we compile the included feature plugins to generate the update-site installer. This is a collection of Eclipse compatible .jar libraries including the specified configurations for the MuT Tool ready to be used by the testers deployed in a production environment.
 
 ![Update-site build](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-synchronize-build-all.png)
 
