@@ -109,7 +109,7 @@ Next press finish.
 
 Lastly, accept to add the Xtext nature to the project.
 
-![Xtext nature](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-xtext-nature.png)
+![Xtext nature](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-xtext-nature.png)
 
 ### Configure the corresponding domain specifications within the new Wodel-Test Designer project
 
@@ -121,19 +121,19 @@ In addition, the Wodel-Test Designer IDE includes code completion and code valid
 
 The model-based [Wodel DSL editor](https://gomezabajo.github.io/Wodel/) for model mutation eases the definition of mutation operators using a smooth and unified syntax for any domain.
 
-![Wodel DSL editor](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-editor.png)
+![Wodel DSL editor](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-editor.png)
 
 We can easily test if our mutation operators are working as expected by means of the integrated Wodel tool for model mutation. We can create a sample artifact of our domain and test the mutation operators against it. To generate the mutants from this Wodel-Test Designer IDE, we need to right-click on the .mutator file, next click on the context menu 'Wodel...' and lastly, click on 'Execute mutations'.
 
-![Mutant generation by means of the Wodel Tool](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-wodel.png)
+![Mutant generation by means of the Wodel Tool](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-wodel.png)
 
 The Wodel-Test Designer framework provides an extension point (class WodelTest.java) to include there the specific ingredients to generate the corresponding MuT tool, like T2M and M2T transformations, how to execute the corresponding generated mutants against the test suites, and so on.
 
-![Wodel-Test Java class](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-java.png)
+![Wodel-Test Java class](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-java.png)
 
 In this example of a [MuT Tool for Logic or Digital Circuits](https://gomezabajo.github.io/Wodel-Test/dropdown/Wodel-Test%20plugins_Wodel-Test%20for%20Logic%20Circuits/), we can benefit from this extension and include a Java class to handle these Logic Circuit artifacts.
 
-![Wodel-Test for Logic Circuits](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-java-3.png)
+![Wodel-Test for Logic Circuits](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-java-2.png)
 
 ### Synthesis of the new MuT Tool update-site installer
 
@@ -141,16 +141,20 @@ When we have already configured the specifications of the new MuT Tool, we can p
 
 To generate an Eclipse update-site installer for the current MuT Tool configuration, we need to right-click on the .mutator file, next click on the context menu 'Wodel-Test...' and lastly, click on 'Generate Wodel-Test update-site'.
 
-![Update-site generation by means of the Wodel-Test Designer framework](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-wodel-test.png)
+![Update-site generation by means of the Wodel-Test Designer framework](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-wodel-test.png)
 
 Next, when the process to generate the feature and update-site plugin projects is finished, we are ready to compile the new MuT tool and generate the update-site package ready to be installed.
 
-![Update-site plugin project](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-generated-update-site.png)
+![Update-site plugin project](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-generated-update-site.png)
 
 Then we synchronize the feature plugin project included within the update-site.
 
-![Feature synchronizing](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-synchronize-update-site.png)
+![Feature synchronizing](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-synchronize-update-site.png)
 
 Lastly, we compile the included feature plugins to generate the update-site installer. This is a collection of Eclipse compatible .jar libraries including the specified configurations for the MuT Tool ready to be installed in a different Eclipse IDE and used by the testers.
 
-![Update-site build](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-synchronize-build-all.png)
+![Update-site build](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-synchronize-build-all.png)
+
+And we have the customised MuT Tool update-site ready to be deployed.
+
+![Update-site build](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-update-site-ready.png)
