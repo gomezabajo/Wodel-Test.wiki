@@ -26,7 +26,7 @@ Then, please uncompress the Eclipse IDE within your local disk and proceed with 
 
 Install Wodel-Test Designer by choosing Help → Install New Software... within the Eclipse IDE. You will need to add the following software site:
 
-[https://gomezabajo.github.io/Wodel/Wodel-Test/update-site/designer](https://gomezabajo.github.io/Wodel/Wodel-Test/update-site/designer)
+[https://gomezabajo.github.io/Wodel/Wodel-Test/designer/update-site](https://gomezabajo.github.io/Wodel/Wodel-Test/designer/update-site)
 
 ![Wodel-Test Designer update-site](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-update-site.png)
 
