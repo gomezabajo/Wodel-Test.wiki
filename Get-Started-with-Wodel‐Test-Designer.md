@@ -103,11 +103,11 @@ Now we select the Wodel-Test extension from the drop-down list provided and cont
 
 The Wizard will guide you through the new Wodel-Test Designer project creation process. You must introduce the domain meta-model to let the Wodel-Test Designer engine load it.
 
-![Meta-model selection](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-meta-model.png)
+![Meta-model selection](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-meta-model.png)
 
 Next press finish.
 
-![Meta-model load](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/wodel-test-designer-meta-model-load.png)
+![Meta-model load](https://gomezabajo.github.io/Wodel-Test/assets/img/tutorial/designer-meta-model-load.png)
 
 Lastly, accept to add the Xtext nature to the project.
 
